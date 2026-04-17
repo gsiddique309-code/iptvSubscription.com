@@ -1,1 +1,1 @@
-# iptvSubscription.com
+# iptvSubscription
